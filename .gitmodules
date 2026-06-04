@@ -1,0 +1,3 @@
+[submodule "Lerobot_Parallel_Gripper"]
+	path = Lerobot_Parallel_Gripper
+	url = git@github-reubenob:ReubenOB/Lerobot_Parallel_Gripper.git

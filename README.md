@@ -17,7 +17,7 @@
   <a href="docs/static/videos/vigil_teaser.mp4"><img alt="Video" src="https://img.shields.io/badge/Video-MP4-1f6feb"></a>
 </p>
 
-<img src="docs/static/images/hero.jpg" alt="Operator wearing Project Aria glasses in front of the bimanual SO-101 coffee-making cell" width="60%">
+<img src="docs/static/images/hero.jpg" alt="Operator wearing Project Aria glasses in front of the bimanual SO-101 coffee-making cell" width="60%"><br>
 
 <em>Fixate is designed to enable gaze-only bimanual manipulation for users with severe motor impairment. The operator wears Project Aria glasses and controls a bimanual robot through eye movements alone.</em>
 

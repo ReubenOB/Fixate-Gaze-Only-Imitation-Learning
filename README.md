@@ -53,7 +53,7 @@ Gaze is often the last voluntary output preserved in progressive motor neuron di
 
 ### What the policy sees
 
-![Camera views during inference](docs/static/images/camera_views.png)
+<p align="center"><img src="docs/static/images/camera_views.png" alt="Camera views during inference" width="100%"></p>
 
 <em>Camera views during inference. Centre: top-down workspace camera. Left/right: wrist-mounted cameras on each arm. Middle and top right: the operator's egocentric Aria RGB view and the hard gaze cutout the policy receives as its fourth camera input.</em>
 
@@ -93,7 +93,7 @@ An orchestrator runs these layers as a finite state machine (`IDLE â†’ RUNNING â
 
 ## Task: bimanual coffee making
 
-![Eight-subtask coffee-making storyboard](docs/static/images/storyboard.png)
+<p align="center"><img src="docs/static/images/storyboard.png" alt="Eight-subtask coffee-making storyboard" width="100%"></p>
 
 <em><b>Stage 1 (Pod):</b> the left arm opens the machine lid, the right arm picks the selected pod and places it inside, and the left arm closes the lid. <b>Stage 2 (Cup):</b> the right arm picks the selected cup, the left arm presses the brew button, the system waits for the cup to fill, and the right arm returns the filled cup. The operator selects each object by looking at it.</em>
 

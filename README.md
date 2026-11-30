@@ -65,7 +65,7 @@ The stock SO-101 gripper could not reliably grasp objects, and a geared parallel
 > [**`Lerobot_Parallel_Gripper`**](https://github.com/ReubenOB/Lerobot_Parallel_Gripper) repository, included here as a submodule.
 
 ```bash
-git clone --recurse-submodules https://github.com/ReubenOB/VIGIL-Vision-Gaze-Based-Imitation-Learning.git
+git clone --recurse-submodules https://github.com/ReubenOB/Fixate-Gaze-Only-Imitation-Learning.git
 # or, if already cloned:
 git submodule update --init --recursive
 ```

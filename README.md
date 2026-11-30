@@ -11,8 +11,10 @@
 ³ National Technical University of Athens, Athens, Greece<br>
 ⁴ CVAS Group, School of Computing Science, University of Glasgow, Glasgow, UK
 
+*Accepted for publication in IEEE Robotics and Automation Letters (RA-L), November 2026*
+
 <p>
-  <a href="#"><img alt="Status" src="https://img.shields.io/badge/IEEE%20RA--L-Accepted-2ea043"></a>
+  <a href="#"><img alt="Status" src="https://img.shields.io/badge/IEEE%20RA--L-Accepted%20for%20publication-2ea043"></a>
   <a href="https://github.com/ReubenOB/Lerobot_Parallel_Gripper"><img alt="Hardware" src="https://img.shields.io/badge/Gripper%20CAD-Open%20Source-2ea043"></a>
   <a href="docs/static/videos/vigil_teaser.mp4"><img alt="Video" src="https://img.shields.io/badge/Video-MP4-1f6feb"></a>
 </p>

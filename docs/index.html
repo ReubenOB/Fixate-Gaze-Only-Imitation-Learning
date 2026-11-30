@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>VIGIL: Vision-Gaze Based Imitation Learning</title>
-  <meta name="description" content="VIGIL: a gaze-only bimanual manipulation framework on $300 hardware. Vision-Eye-Action imitation learning with uncertainty-aware safety for assistive robotics.">
+  <title>Fixate: Gaze-Only Imitation Learning</title>
+  <meta name="description" content="Fixate: gaze-only imitation learning with attention-aware supervisory control for assistive bimanual robotic manipulation, on a ~$300 SO-101 platform with Meta Project Aria glasses.">
 
   <!-- Open Graph -->
-  <meta property="og:title" content="VIGIL: Vision-Gaze Based Imitation Learning">
-  <meta property="og:description" content="Gaze-only bimanual manipulation on $300 hardware — a Vision-Eye-Action paradigm for safe, assistive robotics.">
+  <meta property="og:title" content="Fixate: Gaze-Only Imitation Learning">
+  <meta property="og:description" content="Gaze-only bimanual manipulation on ~$300 hardware: a Vision-Eye-Action paradigm with attention-aware supervisory control.">
   <meta property="og:image" content="static/images/teaser_poster.jpg">
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary_large_image">
@@ -25,9 +25,9 @@
 <section class="hero">
   <div class="hero-body">
     <div class="container is-max-desktop has-text-centered">
-      <h1 class="title is-2 publication-title">VIGIL: Vision-Gaze Based Imitation Learning</h1>
+      <h1 class="title is-2 publication-title">Fixate: Gaze-Only Imitation Learning</h1>
       <h2 class="subtitle is-5 publication-subtitle">
-        Uncertainty-Aware Control for Safe, Assistive Robotic Manipulation
+        with Attention-Aware Supervisory Control for Assistive Bimanual Robotic Manipulation
       </h2>
 
       <div class="is-size-5 publication-authors">
@@ -40,19 +40,24 @@
       </div>
 
       <div class="is-size-6 publication-affiliations">
-        <span class="affil-block"><sup>1</sup>ARARA Lab, University of Glasgow</span>
-        <span class="affil-block"><sup>2</sup>Independent Researcher, Auckland</span>
-        <span class="affil-block"><sup>3</sup>NTU Athens</span>
-        <span class="affil-block"><sup>4</sup>CVAS Group, University of Glasgow</span>
+        <span class="affil-block"><sup>1</sup>ARARA Lab, James Watt School of Engineering, University of Glasgow, UK</span>
+        <span class="affil-block"><sup>2</sup>Independent researcher, Auckland, New Zealand</span>
+        <span class="affil-block"><sup>3</sup>National Technical University of Athens, Greece</span>
+        <span class="affil-block"><sup>4</sup>CVAS Group, School of Computing Science, University of Glasgow, UK</span>
       </div>
 
-      <p class="is-size-6 venue-line">Under review</p>
+      <p class="is-size-6 venue-line">IEEE Robotics and Automation Letters (under review)</p>
 
       <!-- Links -->
       <div class="publication-links">
         <span class="link-block">
           <a href="https://github.com/ReubenOB/VIGIL-Vision-Gaze-Based-Imitation-Learning" class="button is-dark is-rounded">
-            <span class="icon"><i class="fab fa-github"></i></span><span>GitHub</span>
+            <span class="icon"><i class="fab fa-github"></i></span><span>Code</span>
+          </a>
+        </span>
+        <span class="link-block">
+          <a href="https://github.com/ReubenOB/Lerobot_Parallel_Gripper" class="button is-dark is-rounded">
+            <span class="icon"><i class="fas fa-cube"></i></span><span>Gripper CAD</span>
           </a>
         </span>
       </div>
@@ -67,8 +72,8 @@
       <source src="static/videos/vigil_teaser.mp4" type="video/mp4">
     </video>
     <p class="has-text-centered caption">
-      <b>VIGIL</b> lets an operator make coffee with a bimanual robot using <b>eye movements alone</b> —
-      gaze selects objects, eye gestures drive execution, and an attention monitor pauses the robot on inattention.
+      <b>Fixate</b> lets an operator make coffee with a bimanual robot using <b>eye movements alone</b>:
+      gaze selects objects, eye gestures pause, resume and rewind, and an attention monitor pauses the robot when the operator looks away.
     </p>
   </div>
 </section>
@@ -81,21 +86,22 @@
         <h2 class="title is-3">Abstract</h2>
         <div class="content has-text-justified">
           <p>
-            Gaze is often the <i>last voluntary output preserved</i> in progressive motor neuron disease,
-            yet no manipulation framework uses eye-tracking as the <i>sole</i> control modality. We present
-            <b>VIGIL</b>, a gaze-only bimanual manipulation framework built on a <b>~$300 platform</b>
-            comprising dual SO-101 arms and Meta Project Aria glasses with real-time gaze inference at 30&nbsp;Hz,
-            framed as a <b>Vision-Eye-Action (VEA)</b> paradigm that replaces language conditioning with
-            gaze-derived visual masks. The architecture introduces four contributions: (1)&nbsp;an inverted
-            gaze-masking approach that blacks out all pixels <i>except</i> the fixation region, producing a
-            position-invariant policy-conditioning signal without architectural modification; (2)&nbsp;a Random
-            Network Distillation module on the egocentric camera that detects operator inattention
-            (100% detection, 3.7% false alarm) and autonomously pauses execution; (3)&nbsp;an eye-gesture state
-            machine providing hands- and voice-free supervisory control with error recovery; and
-            (4)&nbsp;open-source hardware designs and a Decoupled Evaluation Pipeline (DEP). We validate the full
-            pipeline on a bimanual coffee-making task of eight coordinated subtasks with six objects across
-            <b>180 gaze-conditioned trials</b>, achieving <b>94.4% pod</b> and <b>92.2% cup</b> success with
-            <b>0.6% colour confusion</b>.
+            Gaze is often the last voluntary output preserved in progressive motor neuron diseases, yet no
+            manipulation framework uses eye-tracking as the sole voluntary command modality. We present
+            <b>Fixate</b>, a gaze-only bimanual manipulation framework validated with low-cost, open-source SO-101
+            arms and Meta Project Aria glasses. Gaze inference runs at 30&nbsp;Hz, and control follows a
+            <b>Vision-Eye-Action (VEA)</b> paradigm that conditions policies on a gaze-derived visual mask where
+            vision-language-action models use language. The work makes two contributions. First, a low-cost
+            gaze-only system usable for both imitation learning and robot control, using an inverted gaze mask
+            that blacks out all but the fixation region, with open-source gripper and frame designs and a
+            decoupled evaluation that isolates hardware, policy, and gaze conditioning. Second, a supervision
+            layer for operators who cannot intervene physically: an RND monitor flags attention diversion
+            (100% of deliberate look-aways, 3.7% false alarm) and pauses execution, and eye gestures give
+            hands- and voice-free pause, resume, and rewind. On a bimanual coffee-making task of eight subtasks
+            and six objects, <b>180 gaze-conditioned trials</b> reach <b>94.4% pod</b> and <b>92.2% cup</b>
+            success with <b>0.6% colour confusion</b>, and the remaining failures trace to hardware precision.
+            Reducing the control requirement to gaze alone is a step toward assistive manipulation for people
+            who retain eye movement but no other voluntary motor function.
           </p>
         </div>
       </div>
@@ -109,13 +115,9 @@
     <h2 class="title is-3 has-text-centered">Key Contributions</h2>
     <div class="columns is-multiline">
       <div class="column is-half"><div class="box contrib"><span class="num">1</span>
-        <b>Gaze-only bimanual control on $300 hardware.</b> Real-time, direct gaze conditioning via Meta Project Aria — no foundation-model intermediary.</div></div>
+        <b>Gaze-only imitation learning and control on low-cost hardware.</b> Open-source parallel-linkage grippers and a fixed bimanual frame make the US$300 SO-101 platform usable for demonstration and gaze-driven execution. Policies are conditioned on an inverted hard-cutout gaze mask (Vision-Eye-Action), using Meta Project Aria for real-time gaze with no foundation-model intermediary. A three-way evaluation isolates hardware, policy, and gaze conditioning.</div></div>
       <div class="column is-half"><div class="box contrib"><span class="num">2</span>
-        <b>Inverted gaze masking (hard cutout).</b> Removes all pixels outside the fixation radius rather than adding a marker, giving a position-invariant signal immune to operator posture.</div></div>
-      <div class="column is-half"><div class="box contrib"><span class="num">3</span>
-        <b>Layered safety &amp; supervisory control.</b> An RND attention monitor plus an eye-gesture vocabulary (pause / resume / rewind) — no motor function required.</div></div>
-      <div class="column is-half"><div class="box contrib"><span class="num">4</span>
-        <b>Open hardware + DEP evaluation.</b> A three-level pipeline validating hardware, policy, and gaze conditioning independently.</div></div>
+        <b>Supervision for an operator who cannot physically intervene.</b> An RND monitor on the egocentric image detects attention diversion and pauses the robot, and an eye-gesture vocabulary (directional gaze, eye closure) gives pause, resume, and rewind with no limb, hand, or speech function.</div></div>
     </div>
   </div>
 </section>
@@ -123,8 +125,8 @@
 <!-- ============ HARDWARE ============ -->
 <section class="section pt-0">
   <div class="container is-max-desktop has-text-centered">
-    <h2 class="title is-3">A $300 Bimanual Platform</h2>
-    <img src="static/images/hardware_platform.png" alt="Annotated bimanual SO-101 platform">
+    <h2 class="title is-3">A ~$300 Bimanual Platform</h2>
+    <img src="static/images/platform_cad.png" alt="CAD rendering of the bimanual SO-101 platform">
     <p class="caption">
       CAD rendering of the bimanual SO-101 platform. Each 5-DoF arm is mounted on a fixed plate with fixed
       separation. Three USB cameras provide top-down and wrist-mounted views. The custom parallel-linkage
@@ -137,18 +139,19 @@
 <section class="section pt-0">
   <div class="container is-max-desktop has-text-centered">
     <h2 class="title is-3">Gaze as the Conditioning Signal</h2>
-    <img src="static/images/gaze_modes.png" alt="Four gaze-modulated image representations">
+    <img src="static/images/gaze_encoder.png" alt="Four gaze-modulated representations with encoder activations">
     <p class="caption">
-      Four gaze-modulated image representations evaluated. From left: Gaussian blur, brightness boost,
-      Gaussian attention, and hard cutout (selected). The first three retain background content and are
-      sensitive to operator position relative to the scene, whereas the hard cutout eliminates all context
-      outside the fixation radius.
+      The four gaze-modulated representations of one egocentric frame, each overlaid (yellow) with the layer-4
+      activation of the ResNet-18 encoder from the policy trained on that representation. (A) Gaussian blur,
+      (B) brightness boost, (C) Gaussian attention, (D) hard cutout (selected). Across 192 frames the hard cutout
+      puts 40% of the encoder's response inside the gaze region, against 13&ndash;14% for the additive
+      representations, and its features move by at most 0.3% under shifts, scaling, rotation and lighting changes.
     </p>
     <img src="static/images/camera_views.png" alt="Camera views during coffee preparation" class="mt-5">
     <p class="caption">
-      Camera views during coffee preparation. Centre: top-down workspace camera capturing the global scene.
+      Camera views during inference. Centre: top-down workspace camera capturing the global scene.
       Left/right: wrist-mounted cameras on each arm. Middle and top right panels: the operator's egocentric
-      Aria RGB view and the hard gaze cutout the policy receives as its fourth camera input.
+      Aria RGB view and the hard gaze cutout that the policy receives as its fourth camera input.
     </p>
   </div>
 </section>
@@ -157,14 +160,15 @@
 <section class="section pt-0">
   <div class="container is-max-desktop has-text-centered">
     <h2 class="title is-3">System Architecture</h2>
-    <img src="static/images/system_architecture.png" alt="VIGIL system architecture and task execution flow">
+    <img src="static/images/system_architecture.png" alt="Fixate system architecture and task execution flow">
     <p class="caption">
-      System architecture and task execution flow. The orchestrator coordinates four functional layers:
-      Perception (Aria RGB and eye-tracking streams), Intent (gaze projection, hard cutout, scene
-      classification), Safety (RND distraction monitor, eye-gesture pause/resume/rewind), and Policy
-      (inference and image processing). On the right we have playback which traces a complete coffee task:
-      the user's gaze begins and controls the task, the safety layer monitors attention throughout, and the
-      orchestrator sequences policies/episodes to completion.
+      System architecture and task execution flow. The orchestrator coordinates data across distinct functional
+      layers: Perception captures both human inputs (Aria glasses egocentric and eye streams) and bimanual robot
+      states (top and left/right wrist cameras). Intent processes these streams via gaze tracking to generate an
+      augmented egocentric gaze. Supervision monitors the user continuously through RND attention-diversion
+      detection. Policy drives the system using an Action Chunking Transformer, processing inputs through
+      ResNet-18 to output continuous action chunks. Finally, the Playback module maps specific user eye gestures
+      to execution controls (Begin/Resume, Rewind, Pause, and Monitor).
     </p>
   </div>
 </section>
@@ -179,7 +183,7 @@
       <b>Stage&nbsp;1 (Pod):</b> the left arm opens the machine lid, the right arm picks the selected pod,
       places it inside, and the left arm closes the lid. <b>Stage&nbsp;2 (Cup):</b> the right arm picks the
       selected cup, the left arm presses the brew button, the system waits for the cup to fill, and the right
-      arm places the filled cup at the original position.
+      arm places the filled cup at the original position. The operator selects each object by looking at it.
     </p>
   </div>
 </section>
@@ -199,15 +203,16 @@
         <div class="box stat"><p class="stat-num">0.6%</p><p class="stat-label">Colour confusion<br>(1 / 180)</p></div>
       </div>
       <div class="column has-text-centered">
-        <div class="box stat"><p class="stat-num">97.2&sigma;</p><p class="stat-label">Attentive vs. distracted<br>separation</p></div>
+        <div class="box stat"><p class="stat-num">100%</p><p class="stat-label">Look-aways detected<br>(3.7% false alarm)</p></div>
       </div>
     </div>
     <div class="content has-text-justified">
       <p>
-        Across 180 gaze-conditioned trials, gaze conditioning reliably disambiguates objects (0.6% colour
-        confusion); remaining failures are mechanical (servo drift, overshoot), not perceptual. The
-        <b>RND attention monitor</b> on full egocentric RGB reaches <b>100% detection at 3.7% false alarm</b>;
-        with a 10-frame sustained filter the effective false-alarm probability is ~10<sup>&minus;14</sup>.
+        Across 180 gaze-conditioned trials, gaze conditioning reliably disambiguates objects (1/180 colour
+        confusion); the remaining failures are mechanical (servo drift, pod flipping, overshoot), not perception
+        or gaze conditioning. The <b>RND attention monitor</b> on full egocentric RGB with a ResNet-18 backbone
+        separates attentive from distracted frames by 97.2&sigma;, detecting <b>100% of deliberate look-aways at a
+        3.7% false-alarm rate</b>; a 10-frame (1.0&nbsp;s) sustained filter then triggers the pause.
       </p>
     </div>
     <div class="has-text-centered">
@@ -225,9 +230,9 @@
 <section class="section" id="BibTeX">
   <div class="container is-max-desktop content">
     <h2 class="title is-3">BibTeX</h2>
-    <pre><code>@article{obrien2026vigil,
-  title   = {VIGIL: Vision-Gaze Based Imitation Learning and Uncertainty-Aware
-             Control for Safe, Assistive Robotic Manipulation},
+    <pre><code>@article{obrien2026fixate,
+  title   = {Fixate: Gaze-Only Imitation Learning with Attention-Aware Supervisory
+             Control for Assistive Bimanual Robotic Manipulation},
   author  = {O'Brien, Reuben and de Lange, Rudy De-Xin and Gao, Geng and
              Liarokapis, Minas and Aragon-Camarasa, Gerardo and Gerez, Lucas},
   journal = {IEEE Robotics and Automation Letters (under review)},
@@ -240,7 +245,7 @@
 <footer class="footer">
   <div class="container has-text-centered">
     <p class="is-size-7">
-      The Aria Research Kit glasses were provided by Meta Platforms, Inc. (USA).<br>
+      The Aria Research Kit glasses were provided by Meta Platforms, Inc. (United States of America).<br>
       Page template adapted from the <a href="https://github.com/nerfies/nerfies.github.io">Nerfies</a> project page.
     </p>
   </div>

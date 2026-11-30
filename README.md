@@ -27,6 +27,13 @@
 
 > **Renamed:** this project was previously called **VIGIL** (Vision-Gaze Based Imitation Learning). The paper, code and page now use the name **Fixate**.
 
+## Video
+
+<p align="center">
+  <a href="docs/static/videos/vigil_teaser.mp4"><img src="docs/static/images/teaser_poster.jpg" alt="Fixate video: click to play" width="80%"></a><br>
+  <em>Click the image to play the video (110 s).</em>
+</p>
+
 ## Abstract
 
 Gaze is often the last voluntary output preserved in progressive motor neuron diseases, yet no manipulation framework uses eye-tracking as the sole voluntary command modality. We present **Fixate**, a gaze-only bimanual manipulation framework validated with low-cost, open-source SO-101 arms and Meta Project Aria glasses. Gaze inference runs at 30 Hz, and control follows a **Vision-Eye-Action (VEA)** paradigm that conditions policies on a gaze-derived visual mask where vision-language-action models use language. The work makes two contributions. First, a low-cost gaze-only system usable for both imitation learning and robot control, using an inverted gaze mask that blacks out all but the fixation region, with open-source gripper and frame designs and a decoupled evaluation that isolates hardware, policy, and gaze conditioning. Second, a supervision layer for operators who cannot intervene physically: an RND monitor flags attention diversion (100% of deliberate look-aways, 3.7% false alarm) and pauses execution, and eye gestures give hands- and voice-free pause, resume, and rewind. On a bimanual coffee-making task of eight subtasks and six objects, 180 gaze-conditioned trials reach **94.4% pod** and **92.2% cup** success with **0.6% colour confusion**, and the remaining failures trace to hardware precision. Reducing the control requirement to gaze alone is a step toward assistive manipulation for people who retain eye movement but no other voluntary motor function.

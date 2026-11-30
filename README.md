@@ -27,7 +27,7 @@
 
 ---
 
-> **Renamed:** this project was previously called **VIGIL** (Vision-Gaze Based Imitation Learning). The paper, code and page now use the name **Fixate**.
+> **Renamed:** this project was previously called **VIGIL** (Vision-Gaze Based Imitation Learning). The paper and this page now use the name **Fixate**.
 
 ## Video
 
